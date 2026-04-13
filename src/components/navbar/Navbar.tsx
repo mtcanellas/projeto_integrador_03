@@ -23,7 +23,7 @@ function Navbar() {
                         Categorias
                     </Link>
                     <Link
-                        to="/cadastrarcategoria"
+                        to="/cadastrarCategoria"
                         className="hover:underline"
                     >
                         Cadastrar categoria
