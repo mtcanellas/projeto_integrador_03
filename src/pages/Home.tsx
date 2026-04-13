@@ -3,7 +3,7 @@
 function Home() {
     return (
         <>
-            <div className="bg-slate-100 flex justify-center py-12">
+            <div className="bg-cyan-50 flex justify-center py-12">
                 <div className='container grid grid-cols-2 text-slate-800 px-4'>
                     
                     
