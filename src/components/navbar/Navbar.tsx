@@ -12,7 +12,11 @@ function Navbar() {
                     to="/home"
                     className="text-2xl font-bold"
                 >
-                    Farmacia
+                   
+                       <img src="https://imgur.com/1NQ71Q7.png" 
+                       alt="Logo Farmacia"
+                       className='w-40 h-18 object-contain'
+                        />
                 </Link>
 
                 <div className="flex gap-4 flex-wrap justify-center">

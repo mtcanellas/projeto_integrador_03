@@ -2,7 +2,7 @@ import axios from "axios";
 
 //Puxando a URL base da API com Axios
 const api = axios.create({
-  baseURL: "https://farmacia-nest-t0o5.onrender.com/"
+  baseURL: import.meta.env.VITE_API_URL
 }) 
 
 //Função de listar

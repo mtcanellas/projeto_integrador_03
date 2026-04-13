@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react"
+﻿﻿﻿import { useEffect, useState } from "react"
 import { PacmanLoader } from "react-spinners"
 import type Categoria from "../../../models/Categoria"
 import { listar } from "../../../services/Service"

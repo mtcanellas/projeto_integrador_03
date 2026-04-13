@@ -18,7 +18,7 @@ function App() {
              <Route path="/cadastrarCategoria" element={<FormCategoria />} />
             <Route path="/editarCategoria/:id" element={<FormCategoria />} />
             <Route path="/deletarCategoria/:id" element={<DeletarCategoria />} />
-          
+             
         </Routes>
       </div>
       <Footer />
